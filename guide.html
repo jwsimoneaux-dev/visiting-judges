@@ -92,8 +92,12 @@
   <p>The program holds court records, so it asks for Windows Hello (face, fingerprint, or Windows PIN)
   each time it opens, after a minute away, and whenever Windows locks or sleeps. If Windows Hello is
   not set up on your PC, the program asks you to choose a PIN of its own, 6 to 12 digits, the first
-  time it opens. Keep that PIN somewhere safe: it cannot be recovered, only reset (see
-  <a href="support.html">Support</a>).</p>
+  time it opens. Press <strong>Ctrl+L</strong> to lock it at once when you step away.</p>
+<p><strong>Forgot your PIN?</strong> Click <strong>Forgot PIN?</strong> on the PIN screen. Send the request
+number it shows (<strong>Email it&hellip;</strong> starts the message); a reset code comes back by email to
+the address your code was issued to. Paste it, choose a new PIN, and the program opens. The code works
+once, only on that PC, for one day; you may close the program while you wait. Your records are not
+affected.</p>
   <p>Closing the window keeps the program running in the system tray, by the clock, so reminders
   still arrive. To close it completely, right-click its tray icon and choose <strong>Quit</strong>.</p>
   <h3>The first screens</h3>
@@ -124,7 +128,7 @@
   <table>
     <thead><tr><th>Tab</th><th>What it is for</th></tr></thead>
     <tbody>
-      <tr><td>Dashboard</td><td>What is not yet claimed on a statement, upcoming court settings and trips, deadlines due soon, what is waiting on you, and your active assignments.</td></tr>
+      <tr><td>Dashboard</td><td>What is not yet claimed on a statement, upcoming court settings and trips, deadlines due soon, what is waiting on you, and your active assignments. <strong>Log time</strong> and <strong>Add expense</strong> are at the top.</td></tr>
       <tr><td>Cases</td><td>Every assignment. In a wide window the list is on the left and the open case on the right, with its tabs: Overview, Documents, Court settings, Deadlines, Bonds, Pending, Time, Expenses, Notes, Statements.</td></tr>
       <tr><td>Calendar</td><td>The month: each day you sit, the days you travel, and deadlines. Click a day to add a court setting or trip on it.</td></tr>
       <tr><td>Pending</td><td>Everything waiting on you and every open deadline, soonest first, with overdue items flagged.</td></tr>
@@ -133,7 +137,13 @@
     </tbody>
   </table>
   </div>
-  <p>Wherever you see <strong>ⓘ</strong>, click it for the rule in plain words and the statute or rule behind it.</p>
+  <p>Wherever you see <strong>ⓘ</strong>, click it for the rule in plain words and the statute or rule behind it.
+In a narrow window, <strong>Collapse menu</strong> at the bottom of the menu shrinks it to icons; hover over
+an icon to see its name. <strong>Ctrl+plus</strong> and <strong>Ctrl+minus</strong> change the text size
+(<strong>Ctrl+0</strong> goes back), as does <strong>Settings &rarr; Text size</strong>.</p>
+<p>In any editor, <strong>Ctrl+S</strong> saves and <strong>Esc</strong> closes (asking first if you typed
+something). When <strong>Save</strong> can&rsquo;t be clicked yet, the line beside it says why. After you
+check off a to-do, <strong>Undo</strong> appears for a few seconds.</p>
 
   <h2 id="assignment">3. Your first assignment</h2>
   <p>Click <strong>New assignment</strong> (Dashboard) or <strong>Cases &rarr; New</strong>, and enter the
@@ -161,9 +171,14 @@
     <li><strong>Time:</strong> <strong>Log time</strong>. A Chapter 74 case counts a full day or a half day
     (each date once); a statutory probate case counts actual hours, in person or remote.</li>
     <li><strong>Expenses:</strong> <strong>Mileage trip</strong> figures the round trip at the rate in effect
-    on that date; <strong>Add expense</strong> handles meals, lodging, and the rest, with the receipt
-    attached from a scan or a saved file; it becomes an exhibit on the statement.</li>
-  </ul>
+on that date; <strong>Add expense</strong> handles meals, lodging, and the rest, with
+<strong>Attach receipt&hellip;</strong> for a scan or a saved file; it becomes an exhibit on the statement.
+Type amounts as 1250 or 1,250.00; a comma used as a decimal point (1,5) is flagged, not saved.</li>
+</ul>
+<p><strong>Only active cases take new time and expenses.</strong> When you log time or add an expense, the
+case choices are your active cases. To log something to a completed case, open it and click
+<strong>Reopen case</strong> on its Time or Expenses tab; mark it Completed again (<strong>Edit</strong>)
+when you&rsquo;re done. Entries already on a completed case can still be opened and corrected.</p>
 
   <h2 id="settings">5. Court settings and trips</h2>
   <p><strong>Add court setting</strong> on the case&rsquo;s Court settings tab (or the Dashboard or Calendar).
@@ -172,7 +187,8 @@
   or remote. To put your settings, trips, and deadlines on Outlook or Google Calendar, use <strong>Settings
   &rarr; Calendar &rarr; Save calendar file (.ics)</strong> and open the file in Outlook (or import it into
   Google Calendar). Saving a newer file and opening it again updates the same events instead of adding
-  copies.</p>
+copies: a setting you moved moves, and one you cancelled or deleted (or a deadline you met) is marked
+cancelled.</p>
   <p>After you save an in-person setting, the app offers <strong>Plan travel</strong>, with dates suggested
   by the distance: leave the day before at 150 miles or more, and come home the day after at 250 or more.
   A trip can serve one setting, several, or none. Once it begins, <strong>Log trip expenses</strong>
@@ -221,13 +237,26 @@
   </ul>
 
   <h2 id="statements">8. Statements</h2>
-  <p>Click <strong>Prepare statement</strong> on a case. Review it, then print or <strong>Save PDF</strong>.
-  <strong>Email</strong> saves the statement and its receipts to a folder, opens that folder, and starts a
-  draft to the assigning judge in your email program: attach the files from the folder, and send it
-  yourself. When it is sent, click
+  <p>Click <strong>Prepare statement</strong> on a case. Review it, then <strong>Print&hellip;</strong> or
+<strong>Save PDF</strong>. <strong>Email</strong> prepares a message to the assigning judge: with Outlook,
+a draft opens with the statement and its receipts already attached; with another email program, a draft
+opens beside a folder holding the files, to drag into the message. Review it and send it yourself. When
+it is sent, click
   <strong>Mark submitted&hellip;</strong>: its entries lock, so nothing is claimed twice, and the next statement
   starts fresh. Later, <strong>Mark forwarded to county&hellip;</strong> and <strong>Mark paid&hellip;</strong>. A
   statutory probate case prints on the presiding judge&rsquo;s report form, in hours.</p>
+<h3>Signing and dating</h3>
+<p>Add your signature once in <strong>Settings &rarr; Your signature</strong>: draw it with the mouse or
+touchpad, type your name in a handwriting style, or use a picture of it (PNG, JPEG, or BMP). Only the ink is
+kept, on your PC alone; it is never in your records or backups.</p>
+<p>Each time you print, save, or email a draft statement, the program asks whether to <strong>Sign and
+date</strong> it, <strong>Leave unsigned</strong> (to sign by hand), or <strong>Cancel</strong>. It is never
+signed without that click. Your signature and the date go on your certification line (or the probate
+report&rsquo;s signature line); the presiding judge&rsquo;s approval block stays blank. An emailed statement
+goes out signed, with its receipts. If you have no signature yet, the question offers to adopt one: your
+name in a handwriting style. <strong>Remove signature</strong> takes it off a draft.</p>
+<p class="note">For a sworn or notarized document, use a drawing or scan of your actual signature rather
+than a typed one.</p>
 
   <h2 id="backups">9. Backups, updates, and a new PC</h2>
   <p><strong>Settings &rarr; Backup &amp; other devices &rarr; Back up with documents</strong> writes everything
@@ -260,6 +289,12 @@
       <tr><td>Back up</td><td>Settings &rarr; Backup &amp; other devices &rarr; Back up with documents</td></tr>
       <tr><td>Restore</td><td>First screen &rarr; Restore from a backup&hellip;, or Settings &rarr; Restore&hellip;</td></tr>
       <tr><td>Your code</td><td>Settings &rarr; Windows code &rarr; Enter a code</td></tr>
+<tr><td>Your signature</td><td>Settings &rarr; Your signature</td></tr>
+<tr><td>Log time or an expense</td><td>Dashboard, or Case &rarr; Time or Expenses</td></tr>
+<tr><td>Completed case: log time</td><td>Case &rarr; Time or Expenses &rarr; Reopen case</td></tr>
+<tr><td>Forgot PIN</td><td>PIN screen &rarr; Forgot PIN?</td></tr>
+<tr><td>Lock now</td><td>Ctrl+L</td></tr>
+<tr><td>Text size</td><td>Ctrl+plus / Ctrl+minus, or Settings &rarr; Text size</td></tr>
       <tr><td>Updates</td><td>Settings &rarr; Updates</td></tr>
       <tr><td>Where records are kept</td><td>Settings &rarr; Privacy &rarr; Show where my records are kept</td></tr>
       <tr><td>Sample case</td><td>Settings &rarr; Sample case</td></tr>
